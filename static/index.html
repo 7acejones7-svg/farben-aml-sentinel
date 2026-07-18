@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#f5f5f7">
+  <title>Farben AI AML Operations Copilot</title>
+  <link rel="icon" type="image/png" href="/assets/farben-logo-reference.png">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body class="console-body">
+  <a class="skip-link" href="#console-main">Skip to operations workspace</a>
+  <header class="topbar console-topbar">
+    <a class="console-brand" href="/" aria-label="Farben public website"><span class="console-wordmark">Farben</span><span class="console-ticker">300925.SZ</span></a>
+    <div class="product-name"><b>AI AML</b><span>Operations Copilot</span></div>
+    <div class="header-actions">
+      <span class="system-state"><i class="health-dot"></i><span data-i18n="app.online"></span></span>
+      <span class="mode-pill" data-i18n="app.offline"></span>
+      <button id="regulatorToggle" class="quiet-button" data-i18n="app.regulator"></button>
+      <button id="languageToggle" class="language-button" data-i18n="actions.language"></button>
+      <span class="user-avatar" aria-label="Compliance operator">CO</span>
+    </div>
+  </header>
+  <div class="disclaimer"><span>AI ASSISTED</span><p data-i18n="app.disclaimer"></p></div>
+
+  <div class="layout console-layout">
+    <aside class="sidebar" id="nav" aria-label="AML operations modules">
+      <div class="nav-label">WORKSPACE</div>
+      <button class="nav-item active" data-panel="dashboard"><i>⌂</i><span data-i18n="nav.dashboard"></span></button>
+      <button class="nav-item" data-panel="demo"><i>▶</i><span data-i18n="nav.demo"></span><b class="nav-live">LIVE</b></button>
+      <button class="nav-item" data-panel="cases"><i>◫</i><span data-i18n="nav.cases"></span></button>
+      <button class="nav-item" data-panel="review"><i>✓</i><span data-i18n="nav.review"></span></button>
+      <div class="nav-label">INTELLIGENCE</div>
+      <button class="nav-item" data-panel="agents"><i>✦</i><span data-i18n="nav.agents"></span></button>
+      <button class="nav-item" data-panel="llm"><i>AI</i><span data-i18n="nav.llm"></span></button>
+      <button class="nav-item" data-panel="integrations"><i>↔</i><span data-i18n="nav.integrations"></span></button>
+      <button class="nav-item" data-panel="deployment"><i>⬡</i><span data-i18n="nav.deployment"></span></button>
+      <div class="nav-label">CONTROL</div>
+      <button class="nav-item" data-panel="innovation"><i>◇</i><span data-i18n="nav.innovation"></span></button>
+      <button class="nav-item" data-panel="audit"><i>⌁</i><span data-i18n="nav.audit"></span></button>
+      <div class="sidebar-foot"><span class="mini-orb"></span><div><b>10 / 10</b><small>Agents healthy</small></div></div>
+    </aside>
+
+    <main class="content" id="console-main">
+      <section id="panel-dashboard" class="panel active">
+        <div class="console-hero">
+          <div class="console-hero-copy"><span class="console-kicker">FARBEN AI OPERATIONS COPILOT</span><h1>Make every signal<br><em>legible.</em></h1><p>Investigate evidence, generate governed analysis and move complex AML cases toward a human decision—without losing the audit trail.</p><div class="hero-system-line"><span><i class="health-dot"></i> Evidence services online</span><span>10 specialist agents</span><span>Human approval required</span></div></div>
+          <div class="hero-command-orb" aria-hidden="true"><div class="orb-rings"><i></i><i></i><i></i></div><strong>AI</strong><span>READY</span></div>
+        </div>
+
+        <div class="ai-studio card">
+          <div class="ai-studio-head"><div><span class="console-kicker">AI GENERATE STUDIO</span><h2>Generate an evidence-linked case view.</h2><p>Every output uses the selected synthetic case, specialist traces and policy controls.</p></div><label class="case-picker"><span>ACTIVE CASE</span><select id="aiCaseSelect"><option value="CASE-0001">CASE-0001</option></select></label></div>
+          <div class="ai-generate-grid" id="aiGenerateButtons">
+            <button type="button" data-ai-generate="pre_analysis"><span>01</span><b>Generate pre-analysis</b><small>Cross-check evidence context</small><i>↗</i></button>
+            <button type="button" data-ai-generate="risk_brief"><span>02</span><b>Generate risk brief</b><small>Summarise risk drivers</small><i>↗</i></button>
+            <button type="button" data-ai-generate="network_hypothesis"><span>03</span><b>Generate network hypothesis</b><small>Trace entities and movement</small><i>↗</i></button>
+            <button type="button" data-ai-generate="sar_narrative"><span>04</span><b>Generate SAR narrative</b><small>Prepare an editable draft</small><i>↗</i></button>
+            <button type="button" data-ai-generate="qa_checklist"><span>05</span><b>Generate QA checklist</b><small>Validate evidence and controls</small><i>↗</i></button>
+            <button type="button" data-ai-generate="remediation_plan"><span>06</span><b>Generate control plan</b><small>Propose governed remediation</small><i>↗</i></button>
+          </div>
+          <div class="ai-workbench">
+            <div class="generation-progress" id="aiPipeline"><span class="is-ready"><i>1</i>Load context</span><span><i>2</i>Route specialists</span><span><i>3</i>Synthesise evidence</span><span><i>4</i>Validate policy</span></div>
+            <div class="ai-output" id="aiOutput"><div class="empty-output"><span class="output-spark">✦</span><h3>Select an AI Generate action.</h3><p>Farben will assemble a reproducible view from the selected case and expose every participating agent and evidence reference.</p></div></div>
+          </div>
+        </div>
+
+        <div class="section-head metric-heading"><div><span class="console-kicker">OPERATING PULSE</span><h2 data-i18n="dashboard.title"></h2></div><button class="quiet-button" data-action="loadDashboard" data-i18n="actions.refresh"></button></div>
+        <div id="kpiCards" class="kpi-grid"></div>
+        <div id="beforeAfter" class="card"></div>
+      </section>
+
+      <section id="panel-demo" class="panel">
+        <div class="section-head"><h1 data-i18n="demo.title"></h1><span id="demoStatus" class="status neutral" data-i18n="demo.idle"></span></div>
+        <div class="card controls">
+          <label><span data-i18n="demo.scenario"></span><select id="scenarioSelect"></select></label>
+          <label><span data-i18n="demo.speed"></span><select id="speedSelect"><option value="1">1x</option><option value="2">2x</option><option value="3">3x</option><option value="5">5x</option><option value="10">10x</option></select></label>
+          <label class="check"><input id="loopToggle" type="checkbox"><span data-i18n="demo.loop"></span></label>
+          <button class="primary" data-action="startDemo" data-mutate data-i18n="actions.play"></button>
+          <button data-action="demoPause" data-mutate data-i18n="actions.pause"></button>
+          <button data-action="demoResume" data-mutate data-i18n="actions.resume"></button>
+          <button data-action="demoStep" data-mutate data-i18n="actions.step"></button>
+          <button data-action="demoStop" data-mutate data-i18n="actions.stop"></button>
+          <label><span data-i18n="demo.stage"></span><select id="stageSelect"></select></label>
+          <button data-action="demoJump" data-mutate data-i18n="actions.jump"></button>
+        </div>
+        <div class="demo-grid">
+          <div class="card risk-card"><span data-i18n="demo.risk"></span><strong id="riskScore">0</strong><div class="risk-track"><div id="riskBar"></div></div></div>
+          <div class="card narration-card"><span data-i18n="demo.narration"></span><p id="narration">—</p></div>
+        </div>
+        <div class="card"><h2 data-i18n="demo.timeline"></h2><div id="timeline" class="timeline"></div></div>
+        <div class="card"><h2 data-i18n="demo.graph"></h2><div id="graphNodes" class="graph-nodes"></div></div>
+      </section>
+
+      <section id="panel-cases" class="panel">
+        <div class="section-head"><h1 data-i18n="cases.title"></h1><button data-action="loadCases" data-i18n="actions.refresh"></button></div>
+        <div class="card toolbar"><input id="caseSearch" data-i18n-placeholder="cases.search"><button data-action="loadCases" data-i18n="actions.refresh"></button></div>
+        <form id="ingestForm" class="card form-grid" data-mutate>
+          <label><span data-i18n="forms.customer"></span><input name="customer_id" value="CUS-0001"></label>
+          <label><span data-i18n="forms.amount"></span><input name="amount" type="number" value="25000"></label>
+          <label><span data-i18n="forms.currency"></span><select name="currency"><option>USD</option><option>NGN</option><option>BRL</option><option>MYR</option><option>EUR</option><option>CNY</option><option>AED</option></select></label>
+          <label><span data-i18n="forms.origin"></span><input name="origin_country" value="NG"></label>
+          <label><span data-i18n="forms.destination"></span><input name="destination_country" value="AE"></label>
+          <label><span data-i18n="forms.messageType"></span><select name="message_type"><option>pacs.008</option><option>pacs.002</option><option>MT103</option><option>MT202</option></select></label>
+          <button class="primary" type="submit" data-i18n="actions.ingest"></button>
+        </form>
+        <div id="casesTable" class="table-wrap"></div>
+      </section>
+
+      <section id="panel-review" class="panel">
+        <div class="section-head"><h1 data-i18n="review.title"></h1><button data-action="loadReview" data-i18n="actions.refresh"></button></div>
+        <div id="reviewPerformance" class="kpi-grid compact"></div>
+        <div class="notice" data-i18n="review.fourEyes"></div>
+        <div id="reviewTable" class="table-wrap"></div>
+      </section>
+
+      <section id="panel-agents" class="panel">
+        <div class="section-head"><h1 data-i18n="agents.title"></h1><button data-action="loadAgents" data-i18n="actions.refresh"></button></div>
+        <div id="agentsTable" class="table-wrap"></div>
+      </section>
+
+      <section id="panel-llm" class="panel">
+        <div class="section-head"><h1 data-i18n="llm.title"></h1><div><button data-action="switchModel" data-mutate data-i18n="actions.switch"></button><button data-action="chaosDrill" data-mutate data-i18n="actions.chaos"></button><button data-action="exportUsage" data-i18n="actions.export"></button></div></div>
+        <div id="llmSummary" class="kpi-grid compact"></div>
+        <div class="card"><h2 data-i18n="llm.registry"></h2><div id="modelsTable" class="table-wrap flat"></div></div>
+        <div class="card"><h2 data-i18n="llm.usage"></h2><div id="usageTable" class="table-wrap flat"></div></div>
+        <div class="card"><h2 data-i18n="llm.failover"></h2><pre id="failoverLog"></pre></div>
+      </section>
+
+      <section id="panel-integrations" class="panel">
+        <div class="section-head"><h1 data-i18n="integrations.title"></h1><button data-action="loadIntegrations" data-i18n="actions.refresh"></button></div>
+        <div id="integrationsTable" class="table-wrap"></div>
+      </section>
+
+      <section id="panel-deployment" class="panel">
+        <div class="section-head"><h1 data-i18n="deployment.title"></h1></div>
+        <div id="deploymentModes" class="mode-grid"></div>
+        <div id="deploymentTable" class="table-wrap"></div>
+        <div id="hardware" class="card"></div>
+      </section>
+
+      <section id="panel-innovation" class="panel">
+        <div class="section-head"><h1 data-i18n="innovation.title"></h1></div>
+        <div class="innovation-grid">
+          <div class="card"><h2 data-i18n="innovation.privacy"></h2><button data-action="privacyGuard" data-mutate data-i18n="actions.privacy"></button><div id="privacyResult"></div></div>
+          <div class="card"><h2 data-i18n="innovation.digitalTwin"></h2><button data-action="digitalTwin" data-i18n="actions.replay"></button><div id="twinResult"></div></div>
+          <div class="card"><h2 data-i18n="innovation.redteam"></h2><button data-action="redTeam" data-mutate data-i18n="actions.redteam"></button><div id="redteamResult"></div></div>
+          <div class="card span-2"><h2 data-i18n="innovation.typology"></h2><div id="typologyTable"></div></div>
+          <div class="card"><h2 data-i18n="innovation.federated"></h2><div id="federated"></div></div>
+          <div class="card"><h2 data-i18n="innovation.makerChecker"></h2><div id="makerChecker"></div></div>
+          <div class="card"><h2 data-i18n="innovation.explain"></h2><div id="explainability"></div></div>
+        </div>
+      </section>
+
+      <section id="panel-audit" class="panel">
+        <div class="section-head"><h1 data-i18n="audit.title"></h1><div><button data-action="verifyAudit" data-i18n="actions.verify"></button><button class="danger" data-action="reseed" data-mutate data-i18n="actions.reseed"></button></div></div>
+        <div id="auditVerification" class="notice"></div>
+        <div id="auditTable" class="table-wrap"></div>
+      </section>
+    </main>
+  </div>
+
+  <footer><span data-i18n="app.powered"></span><span data-i18n="app.synthetic"></span><a href="/">Return to public website ↗</a></footer>
+  <div id="toast" class="toast"></div>
+  <dialog id="modal"><div class="modal-head"><h2 id="modalTitle"></h2><button id="modalClose" aria-label="Close">×</button></div><div id="modalBody"></div></dialog>
+  <script src="/assets/app.js"></script>
+  <script src="/assets/splash-cursor.js"></script>
+</body>
+</html>
