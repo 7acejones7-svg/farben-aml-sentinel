@@ -1,0 +1,14 @@
+{
+  "app_name": "Farben AML Sentinel",
+  "seed": 300925,
+  "reference_time": "2026-07-18T09:00:00+08:00",
+  "database": "data/farben_aml.db",
+  "llm": {
+    "mode": "deterministic",
+    "provider": "offline-simulator",
+    "base_url": "",
+    "api_key": "",
+    "model": "farben-reasoning-sim-v1"
+  }
+}
+
